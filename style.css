@@ -1,0 +1,510 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Arial", sans-serif;
+    background: #fff8e7;
+  }
+  
+  /* หน้า SUM */
+  .sum-page {
+    background: linear-gradient(to bottom, red, orange);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .sum-link {
+    font-size: 120px;
+    font-weight: bold;
+    color: gold;
+    text-decoration: none;
+  }
+  
+  /* แถบเมนู */
+  header {
+    background: #fcbfb4;
+    padding: 15px 0;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+  }
+  
+  nav ul li a:hover {
+    background: #ff9966;
+  }
+  
+  nav ul li a.active {
+    background: #f28b50;
+  }
+  
+  /* Main */
+  main {
+    padding: 40px;
+    text-align: center;
+  }
+  
+  main img {
+    max-width: 500px;
+    width: 100%;
+    border: 5px solid #ddd;
+    border-radius: 15px;
+    margin-top: 20px;
+  }
+  /* กรอบรูปภาพ */
+  .image-frame {
+    display: inline-block;
+    padding: 8px;
+    background: #fff;
+    border: 5px solid #d2691e;   /* สีน้ำตาลส้ม */
+    border-radius: 20px;
+    box-shadow: 4px 6px 15px rgba(0,0,0,0.2);
+  }
+  
+  /* กรอบข้อความใหญ่ (เช่น Hello) */
+  .text-frame {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 2rem;
+    border: 3px solid #ff4500;
+    border-radius: 15px;
+    background: #ffe5d0;
+    color: #ff4500;
+    transform: rotate(-5deg);
+  }
+  
+  /* ข้อความกระจายเล็ก ๆ (Hi, Hello) */
+  .text-scatter {
+    position: absolute;
+    font-weight: bold;
+    font-size: 1.5rem;
+    transform: rotate(-10deg);
+  }
+  
+  .text-scatter.red { color: red; }
+  .text-scatter.orange { color: orange; }
+  .text-scatter.yellow { color: gold; }
+  /* กรอบข้อมูลโปรไฟล์ */
+  .profile-box {
+    display: inline-block;
+    padding: 25px 40px;
+    margin: 20px;
+    background: #ffe4b3;         /* ครีม */
+    border-radius: 30px 60px 40px 20px;  /* มนไม่เท่ากัน เหมือนกระดาษ */
+    box-shadow: 4px 6px 15px rgba(0,0,0,0.15);
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+  }
+  /* กรอบรวมเกียรติบัตร */
+  .trophy-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px;
+  }
+  
+  /* กรอบรูปเกียรติบัตร */
+  .Tophy-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .Tophy-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+  
+  .Tophy-item img {
+    width: 70px;
+    margin-bottom: 10px;
+  }
+  
+  .Tophy-item:hover {
+    transform: scale(1.1);
+    color: #ff6600;
+  }
+  .sum-button {
+    font-size: 100px;
+    font-family: Arial, sans-serif;
+    color: #FFD700;
+    text-decoration: none;
+    background: linear-gradient(to bottom, #ff3300, #ff6600);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.sum-button:hover {
+    transform: scale(1.1);
+}
+/* =========================
+   Responsive Design
+   ========================= */
+
+/* Tablet: จอขนาดไม่เกิน 768px */
+@media (max-width: 768px) {
+    nav ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+  
+    nav ul li a {
+      font-size: 20px;
+      padding: 8px 16px;
+    }
+  
+    .sum-link {
+      font-size: 80px;
+    }
+  
+    .sum-button {
+      font-size: 70px;
+    }
+  
+    .text-frame {
+      font-size: 1.5rem;
+      padding: 8px 16px;
+      transform: rotate(-3deg);
+    }
+  
+    .text-scatter {
+      font-size: 1.2rem;
+      transform: rotate(-5deg);
+    }
+  
+    .profile-box {
+      font-size: 1rem;
+      padding: 20px;
+      margin: 15px;
+    }
+  
+    .Tophy-item {
+      font-size: 16px;
+    }
+  
+    .Tophy-item img {
+      width: 60px;
+    }
+  
+    main img {
+      max-width: 100%;
+    }
+  
+    .image-frame {
+      margin-bottom: 20px;
+    }
+  }
+  
+  /* Mobile: จอขนาดไม่เกิน 480px */
+  @media (max-width: 480px) {
+    .sum-link {
+      font-size: 50px;
+      text-align: center;
+    }
+  
+    .sum-button {
+      font-size: 50px;
+      padding: 10px;
+      text-align: center;
+    }
+  
+    nav ul {
+      gap: 15px;
+    }
+  
+    nav ul li a {
+      font-size: 18px;
+      padding: 6px 12px;
+    }
+  
+    .text-frame {
+      font-size: 1.2rem;
+      padding: 6px 12px;
+    }
+  
+    .text-scatter {
+      font-size: 1rem;
+    }
+  
+    .profile-box {
+      font-size: 0.95rem;
+      padding: 15px;
+      margin: 10px;
+      line-height: 1.5rem;
+    }
+  
+    .Tophy-item {
+      font-size: 14px;
+    }
+  
+    .Tophy-item img {
+      width: 50px;
+    }
+  
+    .trophy-grid,
+    .Tophy-grid {
+      grid-template-columns: 1fr; /* รูปเดียวต่อแถวในมือถือ */
+    }
+  
+    main {
+      padding: 20px;
+    }
+  }
+  /* ---------- Responsive for HOME Page ---------- */
+
+/* Layout Fix: ปรับ layout หลักให้อยู่ตรงกลางและมีระยะห่างที่เหมาะสม */
+@media (max-width: 1024px) {
+    main {
+      padding: 20px;
+    }
+  
+    .text-frame {
+      font-size: 1.5rem;
+      padding: 8px 16px;
+    }
+  
+    .image-frame img {
+      width: 100%;
+      max-width: 300px;
+    }
+  }
+  
+  /* ปรับตำแหน่งข้อความกระจาย (text-scatter) ให้อยู่ด้านล่างแทนการวางทับซ้อน */
+  @media (max-width: 768px) {
+    .text-scatter {
+      position: static;
+      display: block;
+      transform: none;
+      margin: 10px 0;
+      text-align: center;
+      font-size: 1.2rem;
+    }
+  
+    main {
+      text-align: center;
+    }
+  
+    .image-frame {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+  
+    .image-frame img {
+      max-width: 90%;
+    }
+  }
+  
+  /* Mobile Friendly */
+  @media (max-width: 480px) {
+    .text-frame {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+  
+    .text-scatter {
+      font-size: 1rem;
+    }
+  }
+  /* ---------- Responsive for SUM Page ---------- */
+
+/* ปรับขนาดข้อความตามขนาดหน้าจอ */
+@media (max-width: 1024px) {
+    .sum-link {
+      font-size: 80px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .sum-link {
+      font-size: 60px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .sum-link {
+      font-size: 40px;
+    }
+  }
+  /* พื้นฐาน layout */
+main {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 30px;
+  }
+  
+  /* รูปภาพปรับขนาด */
+  .image-frame img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+  }
+  
+  /* กรอบข้อความ ปรับขนาดฟอนต์ */
+  .profile-box {
+    max-width: 500px;
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+  }
+  
+  /* Responsive: หน้าจอเล็กกว่า 768px (แท็บเล็ต, มือถือ) */
+  @media (max-width: 768px) {
+    main {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+    }
+  
+    .image-frame, .profile-box {
+      width: 100%;
+      max-width: 350px; /* กำหนดให้เท่ากับขนาดรูป */
+    }
+  
+    .profile-box {
+      font-size: 1rem;
+      text-align: center;
+    }
+  }
+  
+  /* Responsive: หน้าจอเล็กกว่า 480px (มือถือเล็ก) */
+  @media (max-width: 480px) {
+    .profile-box {
+      font-size: 0.9rem;
+      line-height: 1.5rem;
+    }
+  }
+  .trophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 คอลัมน์บนจอใหญ่ */
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .trophy-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+  
+  /* จอขนาดกลาง (แท็บเล็ต) */
+  @media (max-width: 992px) {
+    .trophy-grid {
+      grid-template-columns: repeat(2, 1fr); /* 2 คอลัมน์ */
+      gap: 15px;
+    }
+  }
+  
+  /* จอเล็ก (มือถือ) */
+  @media (max-width: 600px) {
+    .trophy-grid {
+      grid-template-columns: 1fr; /* 1 คอลัมน์ */
+      gap: 10px;
+      padding: 10px;
+    }
+  }
+  /* จัดกริดให้ไอเท็มเรียงกัน 4 คอลัมน์บนจอใหญ่ */
+.Tophy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* สไตล์ไอเท็ม */
+  .Tophy-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+  }
+  
+  .Tophy-item:hover {
+    transform: scale(1.05);
+  }
+  
+  .Tophy-item img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+    object-fit: contain;
+  }
+  
+  /* ข้อความใต้รูป */
+  .Tophy-item span {
+    font-size: 1rem;
+    text-align: center;
+  }
+  
+  /* จอขนาดกลาง (แท็บเล็ต) - 2 คอลัมน์ */
+  @media (max-width: 992px) {
+    .Tophy-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 15px;
+    }
+  }
+  
+  /* จอเล็ก (มือถือ) - 1 คอลัมน์ */
+  @media (max-width: 600px) {
+    .Tophy-grid {
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 10px;
+    }
+    
+    .Tophy-item img {
+      width: 50px;
+      height: 50px;
+    }
+    
+    .Tophy-item span {
+      font-size: 0.9rem;
+    }
+  }
+  
